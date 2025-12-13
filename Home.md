@@ -8,9 +8,9 @@
 
 | | | |
 | :--- | :--- | :--- |
-| 💎 **[[Resources]]**<br>Essences, Reagents, and Materials | � **[[Upgrades]]**<br>Equipment and Stats | � **[[Skills]]**<br>Magic and Rune Mastery |
-| 🧪 **[[Alchemy]]**<br>Potions and Transmutation | ⚔️ **[[Combat]]**<br>Bestiary and Battle Mechanics | |
+| 💎 **[[Resources]]**<br>Essences, Reagents, and Materials | 🔧 **[[Upgrades]]**<br>Equipment and Stats | 📔 **[[Runes]]**<br>Magic and Spell Crafting |
+| 🧪 **[[Alchemy]]**<br>Potions and Transmutation | ⚔️ **[[Combat]]**<br>Bestiary and Battle Mechanics | 📜 **[[Research]]**<br>The Study's Research Tree |
 
 ## 📚 Essential Guides
 * [[Getting Started]] - Read this first.
-* [[Contribution Guidelines]] - How to edit this wiki.
+* [[About]] - Learn more about Spell Crafter.

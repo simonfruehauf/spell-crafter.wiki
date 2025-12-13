@@ -7,10 +7,10 @@
 * 🔧 [[Upgrades]]
 
 ### ⚙️ Mechanics
-* 📔 [[Skills]]
+* 📔 [[Runes]]
 * ⚔️ [[Combat]]
 * 🧪 [[Alchemy]]
+* 📜 [[Research]]
 
 ### 📚 Guides
 * [[Getting Started]]
-
