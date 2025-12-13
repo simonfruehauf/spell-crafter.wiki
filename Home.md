@@ -1,42 +1,17 @@
 # Welcome to Spell Crafter
 
-**Spell Crafter** is an incremental idle game where you take on the role of an aspiring mage. Gather resources, research ancient secrets, craft powerful custom spells, and battle through waves of mythical enemies.
+![Version](https://img.shields.io/badge/version-0.1.0-blue?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-## Core Loop
-1. **Gather**: Accumulate mana and basic essences.
-2. **Research**: Unlock new features, upgrades, and secrets in the Scriptorium.
-3. **Craft**: Combine runes to create unique spells with varying effects.
-4. **Fight**: Test your magic against increasingly difficult foes to earn rare loot.
-5. **Progress**: Upgrade your stats, gear, and workshop to reach godlike power.
+> *A mage's journey from apprentice to archmage, mastering runes and uncovering the secrets of the arcane.*
 
-## Wiki Contents
+## 📂 Quick Navigation
 
-### [Mechanics](Mechanics.md)
-Understand the fundamental rules of the world.
-- **Attributes**: What does WIS actually do?
-- **Combat**: How to survive and win.
-- **Status Effects**: Master controls like Stun and Slow.
+| | | |
+| :--- | :--- | :--- |
+| 💎 **[[Resources|database/Resources]]**<br>Essences, Reagents, and Materials | 📔 **[[Skills|mechanics/Skills]]**<br>Magic and Rune Mastery | 📋 **[[Tasks|world/Tasks]]**<br>Quest log and progression |
+| 🔧 **[[Upgrades|database/Upgrades]]**<br>Equipment and Stats | 🧪 **[[Alchemy|mechanics/Alchemy]]**<br>Potions and Transmutation | ⚔️ **[[Combat|mechanics/Combat]]**<br>Bestiary and Battle Mechanics |
+| 📜 **[[Lore|world/Lore]]**<br>History and world info | | |
 
-### [Grimoire - Magic & Spells](Grimoire.md)
-The heart of a mage's power.
-- **Runes**: A complete catalog of all 25 runic symbols.
-- **Spell Crafting**: The mathematics of magic.
-
-### [Progression & Workshop](Progression)
-Guides to advancing your power.
-- **Research Tree**: Map your path to knowledge.
-- **Upgrades**: Invest in your future.
-
-### [Bestiary](Bestiary.md)
-Know your enemy.
-- Detailed stats and loot tables for all enemies, from Goblins to Cosmic Horrors.
-
-### [Equipment](Equipment.md)
-Gear up for battle.
-- **Slots & Rarity**: Understanding your arsenal.
-- **Item Catalog**: Legendary artifacts and where to find them.
-
-### [Resources](Resources.md)
-The building blocks of creation.
-- **Material Catalog**: Every resource found in the game.
-- **Alchemy**: Transmuting matter.
+## 📚 Essential Guides
+* [[Getting Started|guides/Getting Started]] - Read this first.
+* [[Contribution Guidelines|community/Contribution Guidelines]] - How to edit this wiki.
