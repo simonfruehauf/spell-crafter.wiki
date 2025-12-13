@@ -8,9 +8,8 @@
 
 | | | |
 | :--- | :--- | :--- |
-| 💎 **[[Resources]]**<br>Essences, Reagents, and Materials | 📔 **[[Skills]]**<br>Magic and Rune Mastery | 
-| 🔧 **[[Upgrades]]**<br>Equipment and Stats | 🧪 **[[Alchemy]]**<br>Potions and Transmutation | ⚔️ **[[Combat]]**<br>Bestiary and Battle Mechanics |
-| 📜 **[[Lore]]**<br>History and world info | | |
+| 💎 **[[Resources]]**<br>Essences, Reagents, and Materials | � **[[Upgrades]]**<br>Equipment and Stats | � **[[Skills]]**<br>Magic and Rune Mastery |
+| 🧪 **[[Alchemy]]**<br>Potions and Transmutation | ⚔️ **[[Combat]]**<br>Bestiary and Battle Mechanics | |
 
 ## 📚 Essential Guides
 * [[Getting Started]] - Read this first.

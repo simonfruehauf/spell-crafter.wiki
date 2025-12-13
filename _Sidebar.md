@@ -9,7 +9,6 @@
 ### ⚙️ Mechanics
 * 📔 [[Skills]]
 * ⚔️ [[Combat]]
-* 🧪 [[Crafting]]
 * 🧪 [[Alchemy]]
 
 ### 📚 Guides
