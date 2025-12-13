@@ -8,7 +8,7 @@
 
 | | | |
 | :--- | :--- | :--- |
-| 💎 **[[Resources|database/Resources]]**<br>Essences, Reagents, and Materials | 📔 **[[Skills|mechanics/Skills]]**<br>Magic and Rune Mastery | 📋 **[[Tasks|world/Tasks]]**<br>Quest log and progression |
+| 💎 **[[Resources\|database/Resources]]**<br>Essences, Reagents, and Materials | 📔 **[[Skills|mechanics/Skills]]**<br>Magic and Rune Mastery | 📋 **[[Tasks|world/Tasks]]**<br>Quest log and progression |
 | 🔧 **[[Upgrades|database/Upgrades]]**<br>Equipment and Stats | 🧪 **[[Alchemy|mechanics/Alchemy]]**<br>Potions and Transmutation | ⚔️ **[[Combat|mechanics/Combat]]**<br>Bestiary and Battle Mechanics |
 | 📜 **[[Lore|world/Lore]]**<br>History and world info | | |
 
