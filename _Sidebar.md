@@ -1,25 +1,17 @@
 ### 🧭 Navigation
 * [[Home]]
-* [[About|community/About]]
+* [[About]]
 
 ### 🗃️ Database
-* 💎 [[Resources|database/Resources]]
-* 🔧 [[Upgrades|database/Upgrades]]
+* 💎 [[Resources]]
+* 🔧 [[Upgrades]]
 
 ### ⚙️ Mechanics
-* 📔 [[Skills|mechanics/Skills]]
-* ⚔️ [[Combat|mechanics/Combat]]
-* 🧪 [[Crafting|mechanics/Crafting]]
-* 🧪 [[Alchemy|mechanics/Alchemy]]
-
-### 🌐 World
-* 📜 [[Lore|world/Lore]]
-* 📋 [[Tasks|world/Tasks]]
+* 📔 [[Skills]]
+* ⚔️ [[Combat]]
+* 🧪 [[Crafting]]
+* 🧪 [[Alchemy]]
 
 ### 📚 Guides
-* [[Getting Started|guides/Getting Started]]
+* [[Getting Started]]
 
-### 🤝 Community
-* [[Contribution Guidelines|community/Contribution Guidelines]]
-* [Discord](YOUR_LINK_HERE)
-* [Source Code](YOUR_LINK_HERE)
