@@ -22,7 +22,7 @@ The heart of a mage's power.
 - **Runes**: A complete catalog of all 25 runic symbols.
 - **Spell Crafting**: The mathematics of magic.
 
-### [Progression & Workshop](Progression.md)
+### [Progression & Workshop](Progression)
 Guides to advancing your power.
 - **Research Tree**: Map your path to knowledge.
 - **Upgrades**: Invest in your future.
